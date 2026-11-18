@@ -1,0 +1,66 @@
+import Link from "next/link";
+import { ArrowRight, Eye, Repeat, UserCheck } from "lucide-react";
+import AvatarStage from "./AvatarStage";
+
+const offers = [
+  { icon: Eye, text: "Lessons signed in Nigerian Sign Language" },
+  { icon: Repeat, text: "Watch again, any time, as slow as you like" },
+  { icon: UserCheck, text: "Teachers add new lessons for you" },
+];
+
+export default function Hero() {
+  return (
+    <section className="relative overflow-hidden">
+      <div className="pointer-events-none absolute -top-24 -left-24 h-96 w-96 rounded-full b" />
+      <div className="pointer-events-none absolute top-40 -right-24 h-96 w-96 rounded-full " />
+
+      <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-6 py-10 lg:grid-cols-2">
+        <div className="flex justify-center">
+          <AvatarStage />
+        </div>
+
+        <div>
+          <p className="inline-block rounded-full bg-violet-100 px-4 py-4 text-sm font-bold text-violet-700">
+            A library for Deaf children
+          </p>
+          <h1 className="mt-4 text-4xl font-extrabold leading-tight text-slate-900 sm:text-5xl">
+            Learning you can{" "}
+            <span className="bg-gradient-to-r from-violet-600 to-fuchsia-500 bg-clip-text text-transparent">
+              see.
+            </span>
+          </h1>
+          <p className="mt-4 max-w-lg text-lg leading-relaxed text-slate-600">
+            Uyono explains school subjects in Nigerian Sign Language, so every
+            child can learn in the language they understand best.
+          </p>
+
+          <ul className="mt-6 space-y-3">
+            {offers.map(({ icon: Icon, text }) => (
+              <li key={text} className="flex items-center gap-3 text-base font-semibold text-slate-700">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-violet-100 text-violet-700">
+                  <Icon className="h-5 w-5" aria-hidden="true" />
+                </span>
+                {text}
+              </li>
+            ))}
+          </ul>
+
+          <div className="mt-8 flex flex-wrap gap-3">
+            <Link
+              href="/learn"
+              className="inline-flex items-center gap-2 rounded-2xl bg-violet-600 px-6 py-3.5 text-base font-bold text-white shadow-lg shadow-violet-200 transition hover:-translate-y-0.5 hover:bg-violet-700"
+            >
+              Start learning <ArrowRight className="h-5 w-5" />
+            </Link>
+            <Link
+              href="/teach"
+              className="inline-flex items-center gap-2 rounded-2xl border-2 border-violet-200 bg-white px-6 py-3.5 text-base font-bold text-violet-700 transition hover:-translate-y-0.5 hover:border-violet-400"
+            >
+              I'm a teacher
+            </Link>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
