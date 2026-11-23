@@ -1,0 +1,867 @@
+[
+  {
+    "n": 1,
+    "english": "I am going home.",
+    "gloss": "ME GO HOME",
+    "items": [
+      {
+        "type": "sign",
+        "id": "PRON_ME"
+      },
+      {
+        "type": "sign",
+        "id": "VERB_GO"
+      },
+      {
+        "type": "sign",
+        "id": "PLACE_HOME"
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "english": "What is your name?",
+    "gloss": "YOU NAME WHAT",
+    "items": [
+      {
+        "type": "sign",
+        "id": "PRON_YOU"
+      },
+      {
+        "type": "sign",
+        "id": "NOUN_NAME"
+      },
+      {
+        "type": "sign",
+        "id": "Q_WHAT"
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "english": "My name is Femi.",
+    "gloss": "MY NAME F-E-M-I",
+    "items": [
+      {
+        "type": "sign",
+        "id": "POSS_MY"
+      },
+      {
+        "type": "sign",
+        "id": "NOUN_NAME"
+      },
+      {
+        "type": "fingerspell",
+        "text": "FEMI"
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "english": "Good morning.",
+    "gloss": "GOOD MORNING",
+    "items": [
+      {
+        "type": "sign",
+        "id": "ADJ_GOOD"
+      },
+      {
+        "type": "sign",
+        "id": "TIME_MORNING"
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "english": "Thank you.",
+    "gloss": "THANK-YOU",
+    "items": [
+      {
+        "type": "sign",
+        "id": "THANK_YOU"
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "english": "I want water.",
+    "gloss": "I WANT WATER",
+    "items": [
+      {
+        "type": "sign",
+        "id": "PRON_I"
+      },
+      {
+        "type": "sign",
+        "id": "VERB_WANT"
+      },
+      {
+        "type": "sign",
+        "id": "NOUN_WATER"
+      }
+    ],
+    "altItems": [
+      {
+        "type": "sign",
+        "id": "PRON_ME"
+      },
+      {
+        "type": "sign",
+        "id": "NOUN_WATER"
+      },
+      {
+        "type": "sign",
+        "id": "VERB_WANT"
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "english": "I do not want food.",
+    "gloss": "I FOOD NOT WANT",
+    "items": [
+      {
+        "type": "sign",
+        "id": "PRON_I"
+      },
+      {
+        "type": "sign",
+        "id": "NOUN_FOOD"
+      },
+      {
+        "type": "sign",
+        "id": "NEG_NOT"
+      },
+      {
+        "type": "sign",
+        "id": "VERB_WANT"
+      }
+    ],
+    "altItems": [
+      {
+        "type": "sign",
+        "id": "PRON_ME"
+      },
+      {
+        "type": "sign",
+        "id": "NOUN_FOOD"
+      },
+      {
+        "type": "sign",
+        "id": "NEG_NOT"
+      },
+      {
+        "type": "sign",
+        "id": "VERB_WANT"
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "english": "Where is the school?",
+    "gloss": "SCHOOL WHERE",
+    "items": [
+      {
+        "type": "sign",
+        "id": "PLACE_SCHOOL"
+      },
+      {
+        "type": "sign",
+        "id": "Q_WHERE"
+      }
+    ]
+  },
+  {
+    "n": 9,
+    "english": "Can you help me?",
+    "gloss": "CAN YOU HELP",
+    "items": [
+      {
+        "type": "sign",
+        "id": "VERB_CAN"
+      },
+      {
+        "type": "sign",
+        "id": "PRON_YOU"
+      },
+      {
+        "type": "sign",
+        "id": "VERB_HELP",
+        "direction": "to_self"
+      },
+      {
+        "type": "marker",
+        "kind": "question"
+      }
+    ]
+  },
+  {
+    "n": 10,
+    "english": "I am going to school tomorrow.",
+    "gloss": "ME GO SCHOOL TOMORROW",
+    "items": [
+      {
+        "type": "sign",
+        "id": "PRON_ME"
+      },
+      {
+        "type": "sign",
+        "id": "VERB_GO"
+      },
+      {
+        "type": "sign",
+        "id": "PLACE_SCHOOL"
+      },
+      {
+        "type": "sign",
+        "id": "TIME_TOMORROW"
+      }
+    ]
+  },
+  {
+    "n": 11,
+    "english": "Good afternoon.",
+    "gloss": "GOOD AFTERNOON",
+    "items": [
+      {
+        "type": "sign",
+        "id": "ADJ_GOOD"
+      },
+      {
+        "type": "sign",
+        "id": "TIME_AFTERNOON"
+      }
+    ]
+  },
+  {
+    "n": 12,
+    "english": "Good night.",
+    "gloss": "GOOD NIGHT",
+    "items": [
+      {
+        "type": "sign",
+        "id": "ADJ_GOOD"
+      },
+      {
+        "type": "sign",
+        "id": "TIME_NIGHT"
+      }
+    ]
+  },
+  {
+    "n": 13,
+    "english": "How are you?",
+    "gloss": "HOW",
+    "items": [
+      {
+        "type": "sign",
+        "id": "Q_HOW"
+      }
+    ]
+  },
+  {
+    "n": 14,
+    "english": "I am fine.",
+    "gloss": "FINE",
+    "items": [
+      {
+        "type": "sign",
+        "id": "ADJ_FINE"
+      }
+    ]
+  },
+  {
+    "n": 15,
+    "english": "Please.",
+    "gloss": "PLEASE",
+    "items": [
+      {
+        "type": "sign",
+        "id": "PLEASE"
+      }
+    ]
+  },
+  {
+    "n": 16,
+    "english": "I am sorry.",
+    "gloss": "SORRY",
+    "items": [
+      {
+        "type": "sign",
+        "id": "SORRY"
+      }
+    ]
+  },
+  {
+    "n": 17,
+    "english": "Goodbye.",
+    "gloss": "GOODBYE",
+    "items": [
+      {
+        "type": "sign",
+        "id": "GOODBYE"
+      }
+    ]
+  },
+  {
+    "n": 18,
+    "english": "See you tomorrow.",
+    "gloss": "SEE YOU TOMORROW",
+    "items": [
+      {
+        "type": "sign",
+        "id": "VERB_SEE"
+      },
+      {
+        "type": "sign",
+        "id": "PRON_YOU"
+      },
+      {
+        "type": "sign",
+        "id": "TIME_TOMORROW"
+      }
+    ]
+  },
+  {
+    "n": 19,
+    "english": "What is his name?",
+    "gloss": "HIS NAME WHAT",
+    "items": [
+      {
+        "type": "sign",
+        "id": "PRON_HE"
+      },
+      {
+        "type": "sign",
+        "id": "NOUN_NAME"
+      },
+      {
+        "type": "sign",
+        "id": "Q_WHAT"
+      }
+    ]
+  },
+  {
+    "n": 20,
+    "english": "Her name is Ada.",
+    "gloss": "HER NAME ADA",
+    "items": [
+      {
+        "type": "sign",
+        "id": "PRON_SHE"
+      },
+      {
+        "type": "sign",
+        "id": "NOUN_NAME"
+      },
+      {
+        "type": "fingerspell",
+        "text": "ADA"
+      }
+    ]
+  },
+  {
+    "n": 21,
+    "english": "I want food.",
+    "gloss": "I WANT FOOD",
+    "items": [
+      {
+        "type": "sign",
+        "id": "PRON_I"
+      },
+      {
+        "type": "sign",
+        "id": "VERB_WANT"
+      },
+      {
+        "type": "sign",
+        "id": "NOUN_FOOD"
+      }
+    ],
+    "altItems": [
+      {
+        "type": "sign",
+        "id": "PRON_I"
+      },
+      {
+        "type": "sign",
+        "id": "NOUN_FOOD"
+      },
+      {
+        "type": "sign",
+        "id": "VERB_WANT"
+      }
+    ]
+  },
+  {
+    "n": 22,
+    "english": "Do you want water?",
+    "gloss": "YOU WANT WATER?",
+    "items": [
+      {
+        "type": "sign",
+        "id": "PRON_YOU"
+      },
+      {
+        "type": "sign",
+        "id": "VERB_WANT"
+      },
+      {
+        "type": "sign",
+        "id": "NOUN_WATER"
+      },
+      {
+        "type": "marker",
+        "kind": "question"
+      }
+    ],
+    "altItems": [
+      {
+        "type": "sign",
+        "id": "PRON_YOU"
+      },
+      {
+        "type": "sign",
+        "id": "NOUN_WATER"
+      },
+      {
+        "type": "sign",
+        "id": "VERB_WANT"
+      },
+      {
+        "type": "marker",
+        "kind": "question"
+      }
+    ]
+  },
+  {
+    "n": 23,
+    "english": "Yes, I want water.",
+    "gloss": "YES I WANT WATER",
+    "items": [
+      {
+        "type": "sign",
+        "id": "ANS_YES"
+      },
+      {
+        "type": "sign",
+        "id": "PRON_I"
+      },
+      {
+        "type": "sign",
+        "id": "VERB_WANT"
+      },
+      {
+        "type": "sign",
+        "id": "NOUN_WATER"
+      }
+    ],
+    "altItems": [
+      {
+        "type": "sign",
+        "id": "ANS_YES"
+      },
+      {
+        "type": "sign",
+        "id": "PRON_I"
+      },
+      {
+        "type": "sign",
+        "id": "NOUN_WATER"
+      },
+      {
+        "type": "sign",
+        "id": "VERB_WANT"
+      }
+    ]
+  },
+  {
+    "n": 24,
+    "english": "No, I do not want water.",
+    "gloss": "NO I NOT WANT WATER",
+    "items": [
+      {
+        "type": "sign",
+        "id": "ANS_NO"
+      },
+      {
+        "type": "sign",
+        "id": "PRON_I"
+      },
+      {
+        "type": "sign",
+        "id": "NEG_NOT"
+      },
+      {
+        "type": "sign",
+        "id": "VERB_WANT"
+      },
+      {
+        "type": "sign",
+        "id": "NOUN_WATER"
+      }
+    ],
+    "altItems": [
+      {
+        "type": "sign",
+        "id": "ANS_NO"
+      },
+      {
+        "type": "sign",
+        "id": "PRON_I"
+      },
+      {
+        "type": "sign",
+        "id": "NOUN_WATER"
+      },
+      {
+        "type": "sign",
+        "id": "NEG_NOT"
+      },
+      {
+        "type": "sign",
+        "id": "VERB_WANT"
+      }
+    ]
+  },
+  {
+    "n": 25,
+    "english": "I understand.",
+    "gloss": "I UNDERSTAND",
+    "items": [
+      {
+        "type": "sign",
+        "id": "PRON_I"
+      },
+      {
+        "type": "sign",
+        "id": "VERB_UNDERSTAND"
+      }
+    ]
+  },
+  {
+    "n": 26,
+    "english": "I do not understand.",
+    "gloss": "I NOT UNDERSTAND",
+    "items": [
+      {
+        "type": "sign",
+        "id": "PRON_I"
+      },
+      {
+        "type": "sign",
+        "id": "NEG_NOT"
+      },
+      {
+        "type": "sign",
+        "id": "VERB_UNDERSTAND"
+      }
+    ]
+  },
+  {
+    "n": 27,
+    "english": "Please help me.",
+    "gloss": "PLEASE HELP",
+    "items": [
+      {
+        "type": "sign",
+        "id": "PLEASE"
+      },
+      {
+        "type": "sign",
+        "id": "VERB_HELP",
+        "direction": "to_self"
+      }
+    ]
+  },
+  {
+    "n": 28,
+    "english": "I am going to the market today.",
+    "gloss": "I GO MARKET TODAY",
+    "items": [
+      {
+        "type": "sign",
+        "id": "PRON_I"
+      },
+      {
+        "type": "sign",
+        "id": "VERB_GO"
+      },
+      {
+        "type": "sign",
+        "id": "PLACE_MARKET"
+      },
+      {
+        "type": "sign",
+        "id": "TIME_TODAY"
+      }
+    ]
+  },
+  {
+    "n": 29,
+    "english": "I went home yesterday.",
+    "gloss": "I GO HOME YESTERDAY",
+    "items": [
+      {
+        "type": "sign",
+        "id": "PRON_I"
+      },
+      {
+        "type": "sign",
+        "id": "VERB_GO"
+      },
+      {
+        "type": "sign",
+        "id": "PLACE_HOME"
+      },
+      {
+        "type": "sign",
+        "id": "TIME_YESTERDAY"
+      }
+    ]
+  },
+  {
+    "n": 30,
+    "english": "I am at home now.",
+    "gloss": "ME HOME NOW",
+    "items": [
+      {
+        "type": "sign",
+        "id": "PRON_ME"
+      },
+      {
+        "type": "sign",
+        "id": "PLACE_HOME"
+      },
+      {
+        "type": "sign",
+        "id": "TIME_NOW"
+      }
+    ]
+  },
+  {
+    "n": 31,
+    "english": "Where is the hospital?",
+    "gloss": "HOSPITAL WHERE",
+    "items": [
+      {
+        "type": "sign",
+        "id": "PLACE_HOSPITAL"
+      },
+      {
+        "type": "sign",
+        "id": "Q_WHERE"
+      }
+    ]
+  },
+  {
+    "n": 32,
+    "english": "My mother is at home.",
+    "gloss": "MY MOTHER THERE HOME",
+    "items": [
+      {
+        "type": "sign",
+        "id": "POSS_MY"
+      },
+      {
+        "type": "sign",
+        "id": "FAM_MOTHER"
+      },
+      {
+        "type": "sign",
+        "id": "LOC_THERE"
+      },
+      {
+        "type": "sign",
+        "id": "PLACE_HOME"
+      }
+    ]
+  },
+  {
+    "n": 33,
+    "english": "Where is your father?",
+    "gloss": "YOU FATHER WHERE",
+    "items": [
+      {
+        "type": "sign",
+        "id": "PRON_YOU"
+      },
+      {
+        "type": "sign",
+        "id": "FAM_FATHER"
+      },
+      {
+        "type": "sign",
+        "id": "Q_WHERE"
+      }
+    ]
+  },
+  {
+    "n": 34,
+    "english": "I have one brother.",
+    "gloss": "ME HAVE ONE BROTHER",
+    "items": [
+      {
+        "type": "sign",
+        "id": "PRON_ME"
+      },
+      {
+        "type": "sign",
+        "id": "VERB_HAVE"
+      },
+      {
+        "type": "sign",
+        "id": "NUM_ONE"
+      },
+      {
+        "type": "sign",
+        "id": "NOUN_BROTHER"
+      }
+    ],
+    "altItems": [
+      {
+        "type": "sign",
+        "id": "PRON_I"
+      },
+      {
+        "type": "sign",
+        "id": "VERB_HAVE"
+      },
+      {
+        "type": "sign",
+        "id": "NUM_ONE"
+      },
+      {
+        "type": "sign",
+        "id": "NOUN_BROTHER"
+      }
+    ]
+  },
+  {
+    "n": 35,
+    "english": "I have two sisters.",
+    "gloss": "I HAVE 2 SISTER",
+    "items": [
+      {
+        "type": "sign",
+        "id": "PRON_I"
+      },
+      {
+        "type": "sign",
+        "id": "VERB_HAVE"
+      },
+      {
+        "type": "sign",
+        "id": "NUM_TWO"
+      },
+      {
+        "type": "sign",
+        "id": "NOUN_SISTER"
+      }
+    ]
+  },
+  {
+    "n": 36,
+    "english": "I am a teacher.",
+    "gloss": "ME TEACHER",
+    "items": [
+      {
+        "type": "sign",
+        "id": "PRON_ME"
+      },
+      {
+        "type": "sign",
+        "id": "NOUN_TEACHER"
+      }
+    ]
+  },
+  {
+    "n": 37,
+    "english": "You are my friend.",
+    "gloss": "YOU MY FRIEND",
+    "items": [
+      {
+        "type": "sign",
+        "id": "PRON_YOU"
+      },
+      {
+        "type": "sign",
+        "id": "POSS_MY"
+      },
+      {
+        "type": "sign",
+        "id": "NOUN_FRIEND"
+      }
+    ]
+  },
+  {
+    "n": 38,
+    "english": "I teach sign language.",
+    "gloss": "I TEACH SIGN LANGUAGE",
+    "items": [
+      {
+        "type": "sign",
+        "id": "PRON_I"
+      },
+      {
+        "type": "sign",
+        "id": "VERB_TEACH",
+        "direction": "to_other"
+      },
+      {
+        "type": "sign",
+        "id": "NOUN_SIGN"
+      },
+      {
+        "type": "sign",
+        "id": "NOUN_LANGUAGE"
+      }
+    ]
+  },
+  {
+    "n": 39,
+    "english": "Please teach me.",
+    "gloss": "PLEASE TEACH",
+    "items": [
+      {
+        "type": "sign",
+        "id": "PLEASE"
+      },
+      {
+        "type": "sign",
+        "id": "VERB_TEACH",
+        "direction": "to_self"
+      }
+    ]
+  },
+  {
+    "n": 40,
+    "english": "What is this?",
+    "gloss": "THIS WHAT",
+    "items": [
+      {
+        "type": "sign",
+        "id": "DET_THIS"
+      },
+      {
+        "type": "sign",
+        "id": "Q_WHAT"
+      }
+    ]
+  },
+  {
+    "n": 41,
+    "english": "Who is he?",
+    "gloss": "HIM WHO",
+    "items": [
+      {
+        "type": "sign",
+        "id": "PRON_HE"
+      },
+      {
+        "type": "sign",
+        "id": "Q_WHO"
+      }
+    ]
+  }
+]

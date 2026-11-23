@@ -1,37 +1,64 @@
-const SKIN = "#8d5524";
+"use client";
+
+import { Suspense } from "react";
+import { Canvas } from "@react-three/fiber";
+import { Html } from "@react-three/drei";
+import AvatarModel from "./AvatarModel";
+
+interface AvatarFigureProps {
+  signing: boolean;
+  className?: string;
+}
+
+function AvatarLoading() {
+  return (
+    <Html center>
+      <div className="rounded-xl bg-white/80 px-4 py-2 text-sm font-semibold text-violet-700 shadow">
+        Preparing Uyono...
+      </div>
+    </Html>
+  );
+}
 
 export default function AvatarFigure({
   signing,
   className = "",
-}: {
-  signing: boolean;
-  className?: string;
-}) {
-  const handClass = (anim: string) =>
-    `[transform-box:fill-box] origin-center ${
-      signing ? `animate-[${anim}_1.1s_ease-in-out_infinite] motion-reduce:animate-none` : ""
-    }`;
-
+}: AvatarFigureProps) {
   return (
-    <svg
-      viewBox="0 0 320 340"
-      className={className}
-      role="img"
-      aria-label="Uyono avatar"
-    >
-      <ellipse cx="160" cy="335" rx="135" ry="95" fill="#7c3aed" />
-      <rect x="138" y="190" width="44" height="46" rx="16" fill={SKIN} />
-      <circle cx="160" cy="140" r="62" fill={SKIN} />
-      <path d="M98 135a62 62 0 0 1 124 0q-28-34-62-34t-62 34z" fill="#1f1147" />
-      <circle cx="138" cy="148" r="6" fill="#1e1b4b" />
-      <circle cx="182" cy="148" r="6" fill="#1e1b4b" />
-      <path d="M140 172q20 18 40 0" stroke="#1e1b4b" strokeWidth="5" strokeLinecap="round" fill="none" />
-      <g className={handClass("sign-left")}>
-        <circle cx="78" cy="268" r="30" fill={SKIN} />
-      </g>
-      <g className={handClass("sign-right")}>
-        <circle cx="242" cy="268" r="30" fill={SKIN} />
-      </g>
-    </svg>
+    <div className={`relative overflow-hidden ${className}`}>
+      <Canvas
+        camera={{
+          position: [0, 0, 3.8],
+          fov: 35,
+        }}
+        dpr={[1, 2]}
+        shadows
+        gl={{
+          antialias: true,
+          alpha: true,
+        }}
+      >
+        <ambientLight intensity={1.3} />
+
+        <hemisphereLight
+          args={["#ffffff", "#b9a4e8", 1.5]}
+        />
+
+        <directionalLight
+          position={[3, 5, 4]}
+          intensity={2}
+          castShadow
+        />
+
+        <directionalLight
+          position={[-3, 2, -2]}
+          intensity={0.8}
+        />
+
+        <Suspense fallback={<AvatarLoading />}>
+          <AvatarModel signing={signing} />
+        </Suspense>
+      </Canvas>
+    </div>
   );
 }

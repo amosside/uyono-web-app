@@ -1,0 +1,1037 @@
+[
+  {
+    "id": "PRON_ME",
+    "gloss": "ME",
+    "type": "pronoun",
+    "english": [
+      "me"
+    ],
+    "hand": "Index finger points at the chest.",
+    "nonManual": "",
+    "notes": "Interchangeable with I (confirmed by Femi).",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 1,
+    "status": "described",
+    "clip": null,
+    "equivalentTo": [
+      "PRON_I"
+    ]
+  },
+  {
+    "id": "PRON_I",
+    "gloss": "I",
+    "type": "pronoun",
+    "english": [
+      "I"
+    ],
+    "hand": "Fist with the pinky extended (upright) placed on the chest.",
+    "nonManual": "",
+    "notes": "Interchangeable with ME (confirmed by Femi).",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 6,
+    "status": "described",
+    "clip": null,
+    "equivalentTo": [
+      "PRON_ME"
+    ]
+  },
+  {
+    "id": "POSS_MY",
+    "gloss": "MY",
+    "type": "possessive",
+    "english": [
+      "my"
+    ],
+    "hand": "Open palm placed on the chest.",
+    "nonManual": "",
+    "notes": "",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 3,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "PRON_YOU",
+    "gloss": "YOU",
+    "type": "pronoun",
+    "english": [
+      "you",
+      "your"
+    ],
+    "hand": "Index finger points at the person.",
+    "nonManual": "",
+    "notes": "Same pointing handshape as HE and THIS; only the target differs.",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 2,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "PRON_HE",
+    "gloss": "HE",
+    "type": "pronoun",
+    "english": [
+      "he",
+      "him",
+      "his"
+    ],
+    "hand": "Index finger points at the person (third person).",
+    "nonManual": "",
+    "notes": "Same handshape as YOU and THIS.",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 19,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "PRON_SHE",
+    "gloss": "SHE",
+    "type": "pronoun",
+    "english": [
+      "she",
+      "her"
+    ],
+    "hand": "Open palm facing the person points at the person.",
+    "nonManual": "",
+    "notes": "",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 20,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "DET_THIS",
+    "gloss": "THIS",
+    "type": "determiner",
+    "english": [
+      "this"
+    ],
+    "hand": "Point with the index finger.",
+    "nonManual": "",
+    "notes": "Same handshape as YOU and HE.",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 40,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "LOC_THERE",
+    "gloss": "THERE",
+    "type": "locative",
+    "english": [
+      "there",
+      "at"
+    ],
+    "hand": "Open palm with the thumb folded onto the palm points at the location.",
+    "nonManual": "",
+    "notes": "Used for 'at home' (sentence 32).",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 32,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "VERB_GO",
+    "gloss": "GO",
+    "type": "verb",
+    "english": [
+      "go",
+      "going",
+      "went"
+    ],
+    "hand": "Index finger moves away from the chest to a point in front of the person.",
+    "nonManual": "",
+    "notes": "",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 1,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "VERB_WANT",
+    "gloss": "WANT",
+    "type": "verb",
+    "english": [
+      "want",
+      "wants",
+      "wanted"
+    ],
+    "hand": "Both hands outstretched, palms open, fingers curled into claws (upright), brought to the chest.",
+    "nonManual": "",
+    "notes": "",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 6,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "VERB_CAN",
+    "gloss": "CAN",
+    "type": "verb",
+    "english": [
+      "can",
+      "able"
+    ],
+    "hand": "Both fists closed; move both wrists downward once.",
+    "nonManual": "",
+    "notes": "",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 9,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "VERB_HELP",
+    "gloss": "HELP",
+    "type": "verb",
+    "english": [
+      "help",
+      "helps"
+    ],
+    "hand": "Open left palm; right closed fist with the thumb upright (thumbs-up) placed on the left palm. Moves from the helper toward the receiver.",
+    "nonManual": "",
+    "notes": "Directional: toward self = 'help me', outward = 'help you'.",
+    "directional": true,
+    "components": [],
+    "sourceSentence": 9,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "VERB_SEE",
+    "gloss": "SEE",
+    "type": "verb",
+    "english": [
+      "see"
+    ],
+    "hand": "Closed fist held toward the face; index and second finger open in a V; brought to the bottom eyelid and extended outward.",
+    "nonManual": "",
+    "notes": "",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 18,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "VERB_UNDERSTAND",
+    "gloss": "UNDERSTAND",
+    "type": "verb",
+    "english": [
+      "understand",
+      "understood"
+    ],
+    "hand": "Closed fist facing the signer; hold the index finger with the thumb and flick it out.",
+    "nonManual": "",
+    "notes": "",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 25,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "VERB_HAVE",
+    "gloss": "HAVE",
+    "type": "verb",
+    "english": [
+      "have",
+      "has"
+    ],
+    "hand": "Both palms open, fingers together; move both hands to touch the chest with the fingertips.",
+    "nonManual": "",
+    "notes": "",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 34,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "VERB_TEACH",
+    "gloss": "TEACH",
+    "type": "verb",
+    "english": [
+      "teach",
+      "teaches",
+      "taught"
+    ],
+    "hand": "Both hands form an O (four fingers straight out touching the thumb). Toward self = 'teach me'; toward the target = 'teach you'.",
+    "nonManual": "",
+    "notes": "Directional.",
+    "directional": true,
+    "components": [],
+    "sourceSentence": 39,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "NEG_NOT",
+    "gloss": "NOT",
+    "type": "negation",
+    "english": [
+      "not",
+      "do not",
+      "don't"
+    ],
+    "hand": "Closed fist with the thumb sticking out; brush under the jaw outward.",
+    "nonManual": "Head shake can reinforce the negation.",
+    "notes": "Different from NO (the answer).",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 7,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "ANS_NO",
+    "gloss": "NO",
+    "type": "answer",
+    "english": [
+      "no"
+    ],
+    "hand": "Index and second finger joined, touch the thumb once.",
+    "nonManual": "",
+    "notes": "",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 24,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "ANS_YES",
+    "gloss": "YES",
+    "type": "answer",
+    "english": [
+      "yes"
+    ],
+    "hand": "Y hand ('cowabunga' fist: thumb and pinky out, other fingers closed); bob the wrist up and down.",
+    "nonManual": "",
+    "notes": "",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 23,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "NOUN_NAME",
+    "gloss": "NAME",
+    "type": "noun",
+    "english": [
+      "name"
+    ],
+    "hand": "Index and second finger together on each hand (gun-barrel shape), other fingers folded; right index and second finger tap the left index and second finger once.",
+    "nonManual": "",
+    "notes": "Updated from your sheet: right hand taps left.",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 2,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "Q_WHAT",
+    "gloss": "WHAT",
+    "type": "question word",
+    "english": [
+      "what"
+    ],
+    "hand": "Right index finger; left open palm faces the right hand; right index finger draws a vertical line across the left palm.",
+    "nonManual": "",
+    "notes": "Question word goes last. Updated from your sheet: right-hand dominant.",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 2,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "Q_WHERE",
+    "gloss": "WHERE",
+    "type": "question word",
+    "english": [
+      "where"
+    ],
+    "hand": "Index finger open, other fingers closed; shake the index finger to and fro.",
+    "nonManual": "",
+    "notes": "Question word goes last.",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 8,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "Q_WHO",
+    "gloss": "WHO",
+    "type": "question word",
+    "english": [
+      "who"
+    ],
+    "hand": "Index finger draws a circle around the lips.",
+    "nonManual": "",
+    "notes": "Question word goes last.",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 41,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "Q_HOW",
+    "gloss": "HOW",
+    "type": "question word",
+    "english": [
+      "how"
+    ],
+    "hand": "Two thumbs-up fists; move both fists sideways (like revealing closed fists to someone in front of you).",
+    "nonManual": "",
+    "notes": "HOW alone means 'How are you?' (confirmed).",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 13,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "Q_MARK",
+    "gloss": "QUESTION_MARK",
+    "type": "marker",
+    "english": [
+      "?"
+    ],
+    "hand": "Draw a question mark in the air with the index finger, hooking the finger at the end.",
+    "nonManual": "Alternative to the face: pointed stare, raised eyebrows.",
+    "notes": "Yes/no questions.",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 22,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "ADJ_GOOD",
+    "gloss": "GOOD",
+    "type": "adjective",
+    "english": [
+      "good"
+    ],
+    "hand": "Open right palm touches the lips with the fingers, then is placed on the open left palm.",
+    "nonManual": "",
+    "notes": "",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 4,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "ADJ_FINE",
+    "gloss": "FINE",
+    "type": "adjective",
+    "english": [
+      "fine",
+      "well"
+    ],
+    "hand": "Open fist held sideways (like a hand chop), thumb placed on the chest.",
+    "nonManual": "",
+    "notes": "FINE alone means 'I am fine' (confirmed). Same handshape is used for FATHER, MOTHER and grandparents at other locations.",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 14,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "TIME_MORNING",
+    "gloss": "MORNING",
+    "type": "time",
+    "english": [
+      "morning"
+    ],
+    "hand": "Move the open right palm along the left palm to the crook of the left elbow.",
+    "nonManual": "",
+    "notes": "",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 4,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "TIME_AFTERNOON",
+    "gloss": "AFTERNOON",
+    "type": "time",
+    "english": [
+      "afternoon"
+    ],
+    "hand": "Left hand in front of the body horizontally, palm down; right open palm; place the right elbow on the left hand.",
+    "nonManual": "",
+    "notes": "Greetings follow the sun's position: the left hand is the horizon, the right hand is the sun.",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 11,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "TIME_NIGHT",
+    "gloss": "NIGHT",
+    "type": "time",
+    "english": [
+      "night"
+    ],
+    "hand": "Like AFTERNOON, but the sun is under the horizon: right palm placed on the left hand with the fingers curled under the left hand.",
+    "nonManual": "",
+    "notes": "",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 12,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "TIME_TODAY",
+    "gloss": "TODAY",
+    "type": "time",
+    "english": [
+      "today"
+    ],
+    "hand": "Right index finger touches left index finger (the sign for TO), keep the right index extended, touch the other three fingers to the thumb, move the right hand in that shape to the left elbow.",
+    "nonManual": "",
+    "notes": "Time words go at the end.",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 28,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "TIME_TOMORROW",
+    "gloss": "TOMORROW",
+    "type": "time",
+    "english": [
+      "tomorrow"
+    ],
+    "hand": "Closed fist, thumb sticking out to the side; touch the jaw and rotate forward.",
+    "nonManual": "",
+    "notes": "Time words go at the end.",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 10,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "TIME_YESTERDAY",
+    "gloss": "YESTERDAY",
+    "type": "time",
+    "english": [
+      "yesterday"
+    ],
+    "hand": "Y hand ('cowabunga' fist); touch the side of the mouth with the thumb twice (once on the lip side, once on the jaw).",
+    "nonManual": "",
+    "notes": "Carries the past tense; no separate past marker seen.",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 29,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "TIME_NOW",
+    "gloss": "NOW",
+    "type": "time",
+    "english": [
+      "now"
+    ],
+    "hand": "Both hands form Y with fists pointing skyward; move both hands down.",
+    "nonManual": "",
+    "notes": "Time words go at the end.",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 30,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "NOUN_WATER",
+    "gloss": "WATER",
+    "type": "noun",
+    "english": [
+      "water"
+    ],
+    "hand": "W hand (thumb bends the pinky, other three fingers upright) taps the lips twice.",
+    "nonManual": "",
+    "notes": "",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 6,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "NOUN_FOOD",
+    "gloss": "FOOD",
+    "type": "noun",
+    "english": [
+      "food"
+    ],
+    "hand": "F hand (index finger bent by the thumb, other fingers open) brought to the lips twice.",
+    "nonManual": "",
+    "notes": "",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 7,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "PLACE_HOME",
+    "gloss": "HOME",
+    "type": "noun",
+    "english": [
+      "home",
+      "house"
+    ],
+    "hand": "All four fingers touch the thumb with a space between them; touch the side of the lips, then the jaw.",
+    "nonManual": "",
+    "notes": "",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 1,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "PLACE_SCHOOL",
+    "gloss": "SCHOOL",
+    "type": "noun",
+    "english": [
+      "school"
+    ],
+    "hand": "Open left palm; right fingers tap the bottom part of the left palm.",
+    "nonManual": "",
+    "notes": "",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 8,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "PLACE_MARKET",
+    "gloss": "MARKET",
+    "type": "noun",
+    "english": [
+      "market"
+    ],
+    "hand": "M hands (thumb tucked under the first three fingers) on both hands, placed apart; move them alternately: when the left goes forward, the right goes backward.",
+    "nonManual": "",
+    "notes": "",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 28,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "PLACE_HOSPITAL",
+    "gloss": "HOSPITAL",
+    "type": "noun",
+    "english": [
+      "hospital"
+    ],
+    "hand": "Right H hand (index and second finger, gun barrel) draws a cross on the left shoulder.",
+    "nonManual": "",
+    "notes": "",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 31,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "FAM_FATHER",
+    "gloss": "FATHER",
+    "type": "noun",
+    "english": [
+      "father",
+      "dad"
+    ],
+    "hand": "FINE handshape (open fist sideways, hand-chop) placed on the forehead.",
+    "nonManual": "",
+    "notes": "Derived from your note on sentence 14. Confirm.",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 14,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "FAM_MOTHER",
+    "gloss": "MOTHER",
+    "type": "noun",
+    "english": [
+      "mother",
+      "mum",
+      "mom"
+    ],
+    "hand": "FINE handshape placed on the jaw, under the lips.",
+    "nonManual": "",
+    "notes": "Derived from your note on sentence 14. Confirm.",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 14,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "FAM_GRANDFATHER",
+    "gloss": "GRANDFATHER",
+    "type": "noun",
+    "english": [
+      "grandfather"
+    ],
+    "hand": "FINE handshape on the forehead, moved forward once.",
+    "nonManual": "",
+    "notes": "Derived from your note on sentence 14. Confirm.",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 14,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "FAM_GREAT_GRANDFATHER",
+    "gloss": "GREAT_GRANDFATHER",
+    "type": "noun",
+    "english": [
+      "great-grandfather"
+    ],
+    "hand": "FINE handshape on the forehead, moved forward twice.",
+    "nonManual": "",
+    "notes": "Derived from your note on sentence 14. Confirm.",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 14,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "FAM_GRANDMOTHER",
+    "gloss": "GRANDMOTHER",
+    "type": "noun",
+    "english": [
+      "grandmother"
+    ],
+    "hand": "FINE handshape on the jaw, below the lips, moved forward once.",
+    "nonManual": "",
+    "notes": "Derived from your note on sentence 14. Confirm.",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 14,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "FAM_GREAT_GRANDMOTHER",
+    "gloss": "GREAT_GRANDMOTHER",
+    "type": "noun",
+    "english": [
+      "great-grandmother"
+    ],
+    "hand": "FINE handshape on the jaw, below the lips, moved forward twice.",
+    "nonManual": "",
+    "notes": "Derived from your note on sentence 14. Confirm.",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 14,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "NOUN_BOY",
+    "gloss": "BOY",
+    "type": "noun",
+    "english": [
+      "boy"
+    ],
+    "hand": "Move the hand to the forehead, then bring the fingers to touch the thumb (like tipping a hat).",
+    "nonManual": "",
+    "notes": "",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 34,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "NOUN_GIRL",
+    "gloss": "GIRL",
+    "type": "noun",
+    "english": [
+      "girl"
+    ],
+    "hand": "Hitchhike/highway sign with the thumb pointing backward; brush the hand across the jaw.",
+    "nonManual": "",
+    "notes": "",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 35,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "MOD_PROPER",
+    "gloss": "PROPER",
+    "type": "modifier",
+    "english": [
+      "proper"
+    ],
+    "hand": "Fold all fingers except the index on both hands; place the right hand on the left hand in that position.",
+    "nonManual": "",
+    "notes": "Used to make BROTHER (BOY + PROPER) and SISTER (GIRL + PROPER).",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 34,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "NOUN_BROTHER",
+    "gloss": "BROTHER",
+    "type": "noun",
+    "english": [
+      "brother",
+      "brothers"
+    ],
+    "hand": "BOY, then PROPER.",
+    "nonManual": "",
+    "notes": "Compound.",
+    "directional": false,
+    "components": [
+      "NOUN_BOY",
+      "MOD_PROPER"
+    ],
+    "sourceSentence": 34,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "NOUN_SISTER",
+    "gloss": "SISTER",
+    "type": "noun",
+    "english": [
+      "sister",
+      "sisters"
+    ],
+    "hand": "GIRL, then PROPER.",
+    "nonManual": "",
+    "notes": "Compound. Plural is shown by the number sign.",
+    "directional": false,
+    "components": [
+      "NOUN_GIRL",
+      "MOD_PROPER"
+    ],
+    "sourceSentence": 35,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "MOD_AGENT",
+    "gloss": "AGENT",
+    "type": "modifier",
+    "english": [
+      "-er"
+    ],
+    "hand": "Both palms facing each other move down, like framing a pillar.",
+    "nonManual": "",
+    "notes": "Makes TEACHER from TEACH.",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 36,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "NOUN_TEACHER",
+    "gloss": "TEACHER",
+    "type": "noun",
+    "english": [
+      "teacher"
+    ],
+    "hand": "TEACH, then AGENT.",
+    "nonManual": "",
+    "notes": "Compound.",
+    "directional": false,
+    "components": [
+      "VERB_TEACH",
+      "MOD_AGENT"
+    ],
+    "sourceSentence": 36,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "NOUN_FRIEND",
+    "gloss": "FRIEND",
+    "type": "noun",
+    "english": [
+      "friend"
+    ],
+    "hand": "Hook both index fingers onto each other.",
+    "nonManual": "",
+    "notes": "",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 37,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "NOUN_SIGN",
+    "gloss": "SIGN",
+    "type": "noun",
+    "english": [
+      "sign"
+    ],
+    "hand": "G hands (thumb and index like a gun: barrel and trigger) facing each other; loop one over the other, like drawing circles with both index fingers.",
+    "nonManual": "",
+    "notes": "",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 38,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "NOUN_LANGUAGE",
+    "gloss": "LANGUAGE",
+    "type": "noun",
+    "english": [
+      "language"
+    ],
+    "hand": "One loop (as in SIGN), then pull both G hands away from each other.",
+    "nonManual": "",
+    "notes": "",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 38,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "NUM_ONE",
+    "gloss": "ONE",
+    "type": "number",
+    "english": [
+      "one",
+      "1"
+    ],
+    "hand": "Index finger upright (natural sign).",
+    "nonManual": "",
+    "notes": "",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 34,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "NUM_TWO",
+    "gloss": "TWO",
+    "type": "number",
+    "english": [
+      "two",
+      "2"
+    ],
+    "hand": "Two fingers (natural sign).",
+    "nonManual": "",
+    "notes": "",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 35,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "PLEASE",
+    "gloss": "PLEASE",
+    "type": "phrase",
+    "english": [
+      "please"
+    ],
+    "hand": "Rub the open palm on the chest.",
+    "nonManual": "Mouth 'please' while signing; mouthing helps comprehension.",
+    "notes": "",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 15,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "SORRY",
+    "gloss": "SORRY",
+    "type": "phrase",
+    "english": [
+      "sorry"
+    ],
+    "hand": "Rub a closed fist on the chest.",
+    "nonManual": "",
+    "notes": "",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 16,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "THANK_YOU",
+    "gloss": "THANK_YOU",
+    "type": "phrase",
+    "english": [
+      "thank you",
+      "thanks"
+    ],
+    "hand": "Open palms touch the lips and move forward toward the target.",
+    "nonManual": "",
+    "notes": "Single sign (confirmed).",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 5,
+    "status": "described",
+    "clip": null
+  },
+  {
+    "id": "GOODBYE",
+    "gloss": "GOODBYE",
+    "type": "phrase",
+    "english": [
+      "goodbye",
+      "bye"
+    ],
+    "hand": "Wave at the person (natural sign).",
+    "nonManual": "",
+    "notes": "",
+    "directional": false,
+    "components": [],
+    "sourceSentence": 17,
+    "status": "described",
+    "clip": null
+  }
+]

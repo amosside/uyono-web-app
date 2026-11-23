@@ -1,3 +1,4 @@
+
 import { Suspense } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -28,17 +29,28 @@ async function TopicContent({ params }: { params: Params }) {
   const { subject: subjectSlug, topic: topicSlug } = await params;
   const subject = getSubject(subjectSlug);
   const topic = getTopic(subjectSlug, topicSlug);
+
   if (!subject || !topic) notFound();
 
   return (
     <>
       <Link
         href={`/learn/${subject.slug}`}
-        className="inline-flex items-center gap-2 font-bold text-violet-700 hover:underline"
+        className="inline-flex items-center gap-2 rounded-lg font-bold text-teal-700 transition hover:text-teal-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500 focus-visible:ring-offset-4"
       >
-        <ArrowLeft className="h-4 w-4" /> {subject.title}
+        <ArrowLeft className="h-4 w-4" />
+        {subject.title}
       </Link>
-      <h1 className="mb-6 mt-3 text-3xl font-extrabold text-slate-900">{topic.title}</h1>
+
+      <div className="mb-6 mt-5">
+        <p className="text-sm font-bold uppercase tracking-wider text-teal-700">
+          Learning topic
+        </p>
+        <h1 className="mt-1 text-3xl font-extrabold text-slate-900 sm:text-4xl">
+          {topic.title}
+        </h1>
+      </div>
+
       <LessonPlayer topic={topic} />
     </>
   );

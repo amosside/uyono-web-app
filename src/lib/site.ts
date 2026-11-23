@@ -1,1 +1,1 @@
-export const CONTACT_EMAIL = "femioriodofe@uyono.com"; // TODO: replace with your real email
+export const CONTACT_EMAIL = "femioriodofe@uyono.com"; // placeholder mail

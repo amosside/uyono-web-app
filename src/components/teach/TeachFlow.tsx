@@ -1,8 +1,17 @@
+
 "use client";
 
 import { useState } from "react";
 import Link from "next/link";
-import { ArrowRight, ArrowLeft, Check, Plus, Pencil, Send, PartyPopper } from "lucide-react";
+import {
+  ArrowRight,
+  ArrowLeft,
+  Check,
+  Plus,
+  Pencil,
+  Send,
+  PartyPopper,
+} from "lucide-react";
 import { subjects } from "@/lib/data";
 import { themes } from "@/lib/subject-theme";
 import { splitIntoLines } from "@/lib/segments";
@@ -10,12 +19,14 @@ import { submitContribution } from "@/lib/contributions";
 import WriteStep from "./WriteStep";
 
 type Step = "where" | "write" | "review" | "done";
+
 const steps: { key: Step; label: string }[] = [
   { key: "where", label: "Where" },
   { key: "write", label: "Write" },
   { key: "review", label: "Review" },
   { key: "done", label: "Done" },
 ];
+
 const NEW = "__new";
 
 export default function TeachFlow() {
@@ -31,9 +42,11 @@ export default function TeachFlow() {
 
   const subject = subjects.find((s) => s.slug === subjectSlug);
   const isNew = topicChoice === NEW;
+
   const topicTitle = isNew
     ? newTopic.trim()
     : subject?.topics.find((t) => t.slug === topicChoice)?.title ?? "";
+
   const lines = splitIntoLines(text);
   const stepIndex = steps.findIndex((s) => s.key === step);
 
@@ -50,8 +63,10 @@ export default function TeachFlow() {
 
   const submit = async () => {
     if (!subject) return;
+
     setSubmitting(true);
     setError(null);
+
     try {
       await submitContribution({
         subjectSlug: subject.slug,
@@ -64,9 +79,12 @@ export default function TeachFlow() {
         question: question.trim(),
         answer: answer.trim(),
       });
+
       setStep("done");
     } catch {
-      setError("Could not save your lesson. Check your connection and try again.");
+      setError(
+        "Could not save your lesson. Check your connection and try again."
+      );
     } finally {
       setSubmitting(false);
     }
@@ -75,23 +93,48 @@ export default function TeachFlow() {
   return (
     <div>
       {/* Stepper */}
-      <ol className="mb-8 flex items-center gap-2" aria-label="Progress">
+      <ol
+        className="mb-8 flex items-center gap-2"
+        aria-label="Progress"
+      >
         {steps.map((s, i) => {
           const done = i < stepIndex;
           const current = i === stepIndex;
+
           return (
-            <li key={s.key} className="flex flex-1 items-center gap-2" aria-current={current ? "step" : undefined}>
+            <li
+              key={s.key}
+              className="flex flex-1 items-center gap-2"
+              aria-current={current ? "step" : undefined}
+            >
               <span
-                className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-sm font-extrabold ${
-                  done ? "bg-emerald-500 text-white" : current ? "bg-violet-600 text-white" : "bg-violet-100 text-violet-400"
+                className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-sm font-extrabold transition ${
+                  done
+                    ? "bg-teal-500 text-white"
+                    : current
+                      ? "bg-teal-700 text-white shadow-md shadow-teal-100"
+                      : "bg-teal-50 text-teal-400"
                 }`}
               >
                 {done ? <Check className="h-5 w-5" /> : i + 1}
               </span>
-              <span className={`hidden text-sm font-bold sm:inline ${current ? "text-slate-900" : "text-slate-400"}`}>
+
+              <span
+                className={`hidden text-sm font-bold sm:inline ${
+                  current ? "text-teal-800" : "text-slate-400"
+                }`}
+              >
                 {s.label}
               </span>
-              {i < steps.length - 1 && <span className="h-0.5 flex-1 rounded bg-violet-100" aria-hidden="true" />}
+
+              {i < steps.length - 1 && (
+                <span
+                  className={`h-0.5 flex-1 rounded ${
+                    done ? "bg-teal-400" : "bg-teal-100"
+                  }`}
+                  aria-hidden="true"
+                />
+              )}
             </li>
           );
         })}
@@ -101,11 +144,15 @@ export default function TeachFlow() {
       {step === "where" && (
         <div className="space-y-8">
           <div>
-            <h2 className="text-xl font-extrabold text-slate-900">Which subject?</h2>
+            <h2 className="text-xl font-extrabold text-slate-900">
+              Which subject?
+            </h2>
+
             <div className="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-4">
               {subjects.map((s) => {
                 const { icon: Icon, tile } = themes[s.theme];
                 const selected = s.slug === subjectSlug;
+
                 return (
                   <button
                     key={s.slug}
@@ -117,7 +164,9 @@ export default function TeachFlow() {
                       setNewTopic("");
                     }}
                     className={`flex flex-col items-center gap-2 rounded-3xl py-6 text-lg font-extrabold transition ${tile} ${
-                      selected ? "ring-2 ring-violet-300" : ""
+                      selected
+                        ? "ring-2 ring-teal-600 ring-offset-2"
+                        : "hover:-translate-y-1"
                     }`}
                   >
                     <Icon className="h-10 w-10" aria-hidden="true" />
@@ -130,7 +179,10 @@ export default function TeachFlow() {
 
           {subject && (
             <div>
-              <h2 className="text-xl font-extrabold text-slate-900">Which topic?</h2>
+              <h2 className="text-xl font-extrabold text-slate-900">
+                Which topic?
+              </h2>
+
               <div className="mt-4 flex flex-wrap gap-3">
                 {subject.topics.map((t) => (
                   <button
@@ -140,22 +192,26 @@ export default function TeachFlow() {
                     onClick={() => setTopicChoice(t.slug)}
                     className={`rounded-2xl px-5 py-3 font-bold transition ${
                       topicChoice === t.slug
-                        ? "bg-violet-600 text-white shadow-md"
-                        : "bg-violet-100 text-violet-700 hover:bg-violet-200"
+                        ? "bg-teal-700 text-white shadow-md shadow-teal-100"
+                        : "bg-teal-50 text-teal-800 hover:bg-teal-100"
                     }`}
                   >
                     {t.title}
                   </button>
                 ))}
+
                 <button
                   type="button"
                   aria-pressed={isNew}
                   onClick={() => setTopicChoice(NEW)}
                   className={`flex items-center gap-2 rounded-2xl border-2 border-dashed px-5 py-3 font-bold transition ${
-                    isNew ? "border-violet-600 bg-violet-600 text-white" : "border-violet-300 text-violet-700 hover:bg-violet-50"
+                    isNew
+                      ? "border-teal-700 bg-teal-700 text-white"
+                      : "border-teal-300 text-teal-800 hover:bg-teal-50"
                   }`}
                 >
-                  <Plus className="h-5 w-5" /> New topic
+                  <Plus className="h-5 w-5" />
+                  New topic
                 </button>
               </div>
 
@@ -166,7 +222,7 @@ export default function TeachFlow() {
                   maxLength={60}
                   placeholder="Name of the new topic"
                   aria-label="Name of the new topic"
-                  className="mt-4 w-full max-w-md rounded-2xl border-2 border-violet-100 px-4 py-3 text-base text-slate-500 text-slate-500 font-semibold outline-none focus:border-violet-500"
+                  className="mt-4 w-full max-w-md rounded-2xl border-2 border-teal-100 px-4 py-3 text-base font-semibold text-slate-700 outline-none transition placeholder:font-normal placeholder:text-slate-400 focus:border-teal-500 focus:ring-4 focus:ring-teal-50"
                 />
               )}
             </div>
@@ -177,9 +233,10 @@ export default function TeachFlow() {
               type="button"
               onClick={() => setStep("write")}
               disabled={!subject || !topicTitle}
-              className="flex items-center gap-2 rounded-2xl bg-violet-600 px-6 py-3 font-bold text-white shadow-lg shadow-violet-200 transition hover:bg-violet-700 disabled:opacity-50"
+              className="flex items-center gap-2 rounded-2xl bg-teal-700 px-6 py-3 font-bold text-white shadow-lg shadow-teal-100 transition hover:bg-teal-800 disabled:cursor-not-allowed disabled:opacity-50"
             >
-              Continue <ArrowRight className="h-5 w-5" />
+              Continue
+              <ArrowRight className="h-5 w-5" />
             </button>
           </div>
         </div>
@@ -205,8 +262,15 @@ export default function TeachFlow() {
       {step === "review" && subject && (
         <div className="space-y-6">
           <div className="flex flex-wrap items-center gap-2 text-sm font-bold">
-            <span className={`rounded-full px-4 py-1 ${themes[subject.theme].chip}`}>{subject.title}</span>
-            <span className="rounded-full bg-violet-100 px-4 py-1 text-violet-700">
+            <span
+              className={`rounded-full px-4 py-1 ${
+                themes[subject.theme].chip
+              }`}
+            >
+              {subject.title}
+            </span>
+
+            <span className="rounded-full bg-teal-50 px-4 py-1 text-teal-800">
               {topicTitle}
               {isNew ? " (new topic)" : ""}
             </span>
@@ -216,34 +280,48 @@ export default function TeachFlow() {
             <h2 className="text-xl font-extrabold text-slate-900">
               This is what learners will see, line by line
             </h2>
+
             <ol className="mt-4 space-y-2">
               {lines.map((l, i) => (
-                <li key={i} className="flex items-start gap-3 rounded-2xl bg-violet-50 px-4 py-3">
-                  <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-violet-600 text-sm font-extrabold text-white">
+                <li
+                  key={i}
+                  className="flex items-start gap-3 rounded-2xl border border-teal-100 bg-teal-50/70 px-4 py-3"
+                >
+                  <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-teal-700 text-sm font-extrabold text-white">
                     {i + 1}
                   </span>
-                  <span className="text-lg font-semibold text-slate-800">{l}</span>
+
+                  <span className="text-lg font-semibold text-slate-800">
+                    {l}
+                  </span>
                 </li>
               ))}
             </ol>
+
             {lines.length > 12 && (
               <p className="mt-3 rounded-xl bg-amber-50 px-4 py-2 text-sm font-semibold text-amber-800">
-                This is a long lesson ({lines.length} lines). Young learners do better with 3 to 10 lines. You could split it into two lessons.
+                This is a long lesson ({lines.length} lines). Young learners
+                do better with 3 to 10 lines. You could split it into two
+                lessons.
               </p>
             )}
           </div>
 
           {question.trim() && (
-            <div className="rounded-3xl bg-white p-5 ring-1 ring-violet-100">
+            <div className="rounded-3xl border border-teal-100 bg-white p-5">
               <p className="font-extrabold text-slate-900">Question</p>
               <p className="mt-1 text-slate-700">{question}</p>
+
               <p className="mt-3 font-extrabold text-slate-900">Answer</p>
               <p className="mt-1 text-slate-700">{answer}</p>
             </div>
           )}
 
           {error && (
-            <p role="alert" className="rounded-xl bg-rose-50 px-4 py-3 font-semibold text-rose-700">
+            <p
+              role="alert"
+              className="rounded-xl bg-rose-50 px-4 py-3 font-semibold text-rose-700"
+            >
               {error}
             </p>
           )}
@@ -252,17 +330,20 @@ export default function TeachFlow() {
             <button
               type="button"
               onClick={() => setStep("write")}
-              className="flex items-center gap-2 rounded-2xl px-5 py-3 font-bold text-violet-700 hover:bg-violet-50"
+              className="flex items-center gap-2 rounded-2xl px-5 py-3 font-bold text-teal-800 transition hover:bg-teal-50"
             >
-              <Pencil className="h-5 w-5" /> Edit
+              <Pencil className="h-5 w-5" />
+              Edit
             </button>
+
             <button
               type="button"
               onClick={submit}
               disabled={submitting}
-              className="flex items-center gap-2 rounded-2xl bg-emerald-500 px-6 py-3 font-bold text-white shadow-lg shadow-emerald-200 transition hover:bg-emerald-600 disabled:opacity-60"
+              className="flex items-center gap-2 rounded-2xl bg-teal-700 px-6 py-3 font-bold text-white shadow-lg shadow-teal-100 transition hover:bg-teal-800 disabled:cursor-not-allowed disabled:opacity-60"
             >
-              <Send className="h-5 w-5" /> {submitting ? "Saving…" : "Confirm and submit"}
+              <Send className="h-5 w-5" />
+              {submitting ? "Saving…" : "Confirm and submit"}
             </button>
           </div>
         </div>
@@ -270,24 +351,36 @@ export default function TeachFlow() {
 
       {/* Step 4: done */}
       {step === "done" && (
-        <div className="flex flex-col items-center rounded-[2rem] bg-violet-50 px-6 py-14 text-center">
-          <span className="flex h-20 w-20 items-center justify-center rounded-full bg-emerald-500 text-white">
+        <div className="flex flex-col items-center rounded-[2rem] border border-teal-100 bg-teal-50/70 px-6 py-14 text-center">
+          <span className="flex h-20 w-20 items-center justify-center rounded-full bg-teal-600 text-white shadow-lg shadow-teal-100">
             <PartyPopper className="h-10 w-10" />
           </span>
-          <h2 className="mt-5 text-2xl font-extrabold text-slate-900">Thank you!</h2>
+
+          <h2 className="mt-5 text-2xl font-extrabold text-slate-900">
+            Thank you!
+          </h2>
+
           <p className="mt-2 max-w-md text-slate-600">
-            Your lesson is saved and waiting to be turned into sign for the children.
+            Your lesson is saved and waiting to be turned into sign for the
+            children.
           </p>
+
           <div className="mt-6 flex flex-wrap justify-center gap-3">
             <button
               type="button"
               onClick={reset}
-              className="flex items-center gap-2 rounded-2xl bg-violet-600 px-6 py-3 font-bold text-white hover:bg-violet-700"
+              className="flex items-center gap-2 rounded-2xl bg-teal-700 px-6 py-3 font-bold text-white transition hover:bg-teal-800"
             >
-              <Plus className="h-5 w-5" /> Add another lesson
+              <Plus className="h-5 w-5" />
+              Add another lesson
             </button>
-            <Link href="/" className="flex items-center gap-2 rounded-2xl px-6 py-3 font-bold text-violet-700 hover:bg-white">
-              <ArrowLeft className="h-5 w-5" /> Home
+
+            <Link
+              href="/"
+              className="flex items-center gap-2 rounded-2xl px-6 py-3 font-bold text-teal-800 transition hover:bg-white"
+            >
+              <ArrowLeft className="h-5 w-5" />
+              Home
             </Link>
           </div>
         </div>

@@ -1,0 +1,550 @@
+{
+  "schemaVersion": "1.0.0",
+  "nslStatus": "pending_educator_translation",
+  "lessons": [
+    {
+      "id": "science-water-cycle-primary",
+      "title": "The Water Cycle",
+      "subject": "Basic Science",
+      "level": "Primary",
+      "learningObjectives": [
+        "Explain why water is important to living things",
+        "Describe evaporation, condensation, precipitation and collection",
+        "Explain that the water cycle repeats"
+      ],
+      "segments": [
+        {
+          "id": "water-intro",
+          "heading": "Water is important",
+          "teacherText": "Water is important to all living things. We drink water, plants need water, and animals need water to survive.",
+          "visualCue": "Show people, plants and animals using water.",
+          "semanticUnits": [
+            "WATER",
+            "LIVING_THINGS",
+            "DRINK",
+            "PLANTS",
+            "ANIMALS",
+            "SURVIVE"
+          ],
+          "nslSequence": [],
+          "educatorStatus": "pending"
+        },
+        {
+          "id": "water-evaporation",
+          "heading": "Evaporation",
+          "teacherText": "The sun heats water in rivers, lakes and oceans. Some of the water changes into water vapour and rises into the air. This process is called evaporation.",
+          "visualCue": "Show the sun heating water and vapour rising.",
+          "semanticUnits": [
+            "SUN",
+            "HEAT",
+            "WATER",
+            "CHANGE",
+            "WATER_VAPOUR",
+            "RISE",
+            "AIR",
+            "EVAPORATION"
+          ],
+          "nslSequence": [],
+          "educatorStatus": "pending"
+        },
+        {
+          "id": "water-condensation",
+          "heading": "Condensation",
+          "teacherText": "Water vapour rises and cools down. It changes into tiny water droplets that gather together to form clouds. This process is called condensation.",
+          "visualCue": "Show vapour cooling into droplets and forming a cloud.",
+          "semanticUnits": [
+            "WATER_VAPOUR",
+            "RISE",
+            "COOL",
+            "WATER_DROPLETS",
+            "GATHER",
+            "CLOUD",
+            "CONDENSATION"
+          ],
+          "nslSequence": [],
+          "educatorStatus": "pending"
+        },
+        {
+          "id": "water-precipitation",
+          "heading": "Precipitation",
+          "teacherText": "When water droplets in clouds become heavy, water falls back to the earth as rain. This is called precipitation.",
+          "visualCue": "Show a cloud becoming heavy and rain falling.",
+          "semanticUnits": [
+            "WATER_DROPLETS",
+            "CLOUD",
+            "HEAVY",
+            "FALL",
+            "EARTH",
+            "RAIN",
+            "PRECIPITATION"
+          ],
+          "nslSequence": [],
+          "educatorStatus": "pending"
+        },
+        {
+          "id": "water-collection",
+          "heading": "Collection",
+          "teacherText": "Rainwater collects in rivers, lakes and oceans. The cycle then continues.",
+          "visualCue": "Show rainwater collecting in rivers, lakes and oceans.",
+          "semanticUnits": [
+            "RAIN",
+            "COLLECT",
+            "RIVER",
+            "LAKE",
+            "OCEAN",
+            "CYCLE",
+            "CONTINUE"
+          ],
+          "nslSequence": [],
+          "educatorStatus": "pending"
+        }
+      ],
+      "questions": [
+        {
+          "id": "wq1",
+          "question": "What causes water to evaporate?",
+          "options": [
+            "The sun's heat",
+            "The moon",
+            "Wind alone"
+          ],
+          "answer": "The sun's heat"
+        },
+        {
+          "id": "wq2",
+          "question": "What forms when water vapour cools?",
+          "options": [
+            "Clouds",
+            "Sand",
+            "Rocks"
+          ],
+          "answer": "Clouds"
+        },
+        {
+          "id": "wq3",
+          "question": "What is precipitation?",
+          "options": [
+            "Water falling from clouds",
+            "Water becoming vapour",
+            "Water entering roots"
+          ],
+          "answer": "Water falling from clouds"
+        },
+        {
+          "id": "wq4",
+          "question": "Where can rainwater collect?",
+          "options": [
+            "Rivers, lakes and oceans",
+            "Only on rooftops",
+            "Only underground"
+          ],
+          "answer": "Rivers, lakes and oceans"
+        }
+      ]
+    },
+    {
+      "id": "science-photosynthesis-primary",
+      "title": "Photosynthesis",
+      "subject": "Basic Science",
+      "level": "Primary",
+      "learningObjectives": [
+        "Explain that green plants make their own food",
+        "Identify sunlight, water and carbon dioxide as inputs",
+        "Identify glucose and oxygen as products"
+      ],
+      "segments": [
+        {
+          "id": "photo-intro",
+          "heading": "What is photosynthesis?",
+          "teacherText": "Plants are living things. Unlike humans and animals, green plants can make their own food through a process called photosynthesis.",
+          "visualCue": "Show a green plant with sunlight.",
+          "semanticUnits": [
+            "PLANT",
+            "LIVING_THING",
+            "HUMAN",
+            "ANIMAL",
+            "MAKE",
+            "OWN",
+            "FOOD",
+            "PHOTOSYNTHESIS"
+          ],
+          "nslSequence": [],
+          "educatorStatus": "pending"
+        },
+        {
+          "id": "photo-sunlight",
+          "heading": "Sunlight",
+          "teacherText": "Plants need energy from sunlight to make food.",
+          "visualCue": "Show sunlight reaching green leaves.",
+          "semanticUnits": [
+            "PLANT",
+            "NEED",
+            "ENERGY",
+            "SUNLIGHT",
+            "MAKE",
+            "FOOD"
+          ],
+          "nslSequence": [],
+          "educatorStatus": "pending"
+        },
+        {
+          "id": "photo-water",
+          "heading": "Water",
+          "teacherText": "Plants absorb water from the soil through their roots.",
+          "visualCue": "Show roots absorbing water from soil.",
+          "semanticUnits": [
+            "PLANT",
+            "ABSORB",
+            "WATER",
+            "SOIL",
+            "ROOT"
+          ],
+          "nslSequence": [],
+          "educatorStatus": "pending"
+        },
+        {
+          "id": "photo-carbon-dioxide",
+          "heading": "Carbon dioxide",
+          "teacherText": "Plants take in carbon dioxide from the air through tiny openings in their leaves.",
+          "visualCue": "Show air entering a leaf through tiny openings.",
+          "semanticUnits": [
+            "PLANT",
+            "TAKE_IN",
+            "CARBON_DIOXIDE",
+            "AIR",
+            "TINY_OPENING",
+            "LEAF"
+          ],
+          "nslSequence": [],
+          "educatorStatus": "pending"
+        },
+        {
+          "id": "photo-food",
+          "heading": "Food production",
+          "teacherText": "Using sunlight, water and carbon dioxide, plants produce glucose, which they use as food.",
+          "visualCue": "Show sunlight, water and carbon dioxide entering a plant; show glucose being produced.",
+          "semanticUnits": [
+            "SUNLIGHT",
+            "WATER",
+            "CARBON_DIOXIDE",
+            "PLANT",
+            "PRODUCE",
+            "GLUCOSE",
+            "FOOD"
+          ],
+          "nslSequence": [],
+          "educatorStatus": "pending"
+        },
+        {
+          "id": "photo-oxygen",
+          "heading": "Oxygen",
+          "teacherText": "Oxygen is released into the air during photosynthesis.",
+          "visualCue": "Show oxygen leaving the leaves.",
+          "semanticUnits": [
+            "OXYGEN",
+            "RELEASE",
+            "AIR",
+            "PHOTOSYNTHESIS"
+          ],
+          "nslSequence": [],
+          "educatorStatus": "pending"
+        }
+      ],
+      "questions": [
+        {
+          "id": "pq1",
+          "question": "What is photosynthesis?",
+          "options": [
+            "How green plants make food",
+            "How animals sleep",
+            "How rocks are formed"
+          ],
+          "answer": "How green plants make food"
+        },
+        {
+          "id": "pq2",
+          "question": "Where do plants absorb water?",
+          "options": [
+            "From the soil through roots",
+            "From sunlight",
+            "From flowers"
+          ],
+          "answer": "From the soil through roots"
+        },
+        {
+          "id": "pq3",
+          "question": "What do plants get from sunlight?",
+          "options": [
+            "Energy",
+            "Soil",
+            "Oxygen only"
+          ],
+          "answer": "Energy"
+        },
+        {
+          "id": "pq4",
+          "question": "Which gas is released during photosynthesis?",
+          "options": [
+            "Oxygen",
+            "Carbon dioxide only",
+            "Nitrogen"
+          ],
+          "answer": "Oxygen"
+        }
+      ]
+    },
+    {
+      "id": "math-addition-subtraction-primary",
+      "title": "Addition and Subtraction",
+      "subject": "Mathematics",
+      "level": "Primary",
+      "learningObjectives": [
+        "Describe addition as combining quantities",
+        "Describe subtraction as taking away a quantity",
+        "Solve simple addition and subtraction examples"
+      ],
+      "segments": [
+        {
+          "id": "math-intro",
+          "heading": "Two operations",
+          "teacherText": "Mathematics helps us count, compare and solve problems. Two important mathematical operations are addition and subtraction.",
+          "visualCue": "Show groups of countable objects.",
+          "semanticUnits": [
+            "MATHEMATICS",
+            "COUNT",
+            "COMPARE",
+            "SOLVE",
+            "PROBLEM",
+            "ADDITION",
+            "SUBTRACTION"
+          ],
+          "nslSequence": [],
+          "educatorStatus": "pending"
+        },
+        {
+          "id": "math-addition",
+          "heading": "Addition",
+          "teacherText": "Addition means combining two or more quantities to find a total. If you have two apples and receive three more apples, you now have five apples. Two plus three equals five.",
+          "visualCue": "Animate two apples joining three apples; display 2 + 3 = 5.",
+          "semanticUnits": [
+            "ADDITION",
+            "COMBINE",
+            "QUANTITY",
+            "TOTAL",
+            "APPLE",
+            "TWO",
+            "THREE",
+            "FIVE"
+          ],
+          "nslSequence": [],
+          "educatorStatus": "pending"
+        },
+        {
+          "id": "math-subtraction",
+          "heading": "Subtraction",
+          "teacherText": "Subtraction means taking away one quantity from another. If you have five oranges and give away two, you have three oranges remaining. Five minus two equals three.",
+          "visualCue": "Show five oranges, remove two and show three remaining.",
+          "semanticUnits": [
+            "SUBTRACTION",
+            "TAKE_AWAY",
+            "QUANTITY",
+            "ORANGE",
+            "FIVE",
+            "TWO",
+            "THREE",
+            "REMAIN"
+          ],
+          "nslSequence": [],
+          "educatorStatus": "pending"
+        },
+        {
+          "id": "math-compare",
+          "heading": "Compare the operations",
+          "teacherText": "Addition increases a quantity, while subtraction decreases a quantity.",
+          "visualCue": "Show one group growing and another becoming smaller.",
+          "semanticUnits": [
+            "ADDITION",
+            "INCREASE",
+            "QUANTITY",
+            "SUBTRACTION",
+            "DECREASE"
+          ],
+          "nslSequence": [],
+          "educatorStatus": "pending"
+        }
+      ],
+      "questions": [
+        {
+          "id": "aq1",
+          "question": "What does addition mean?",
+          "options": [
+            "Combining quantities",
+            "Taking away",
+            "Dividing equally"
+          ],
+          "answer": "Combining quantities"
+        },
+        {
+          "id": "aq2",
+          "question": "What does subtraction mean?",
+          "options": [
+            "Taking away",
+            "Combining quantities",
+            "Repeating a number"
+          ],
+          "answer": "Taking away"
+        },
+        {
+          "id": "aq3",
+          "question": "What is 4 + 3?",
+          "options": [
+            "7",
+            "6",
+            "8"
+          ],
+          "answer": "7"
+        },
+        {
+          "id": "aq4",
+          "question": "What is 8 - 5?",
+          "options": [
+            "3",
+            "2",
+            "4"
+          ],
+          "answer": "3"
+        }
+      ]
+    },
+    {
+      "id": "math-fractions-primary",
+      "title": "Understanding Fractions",
+      "subject": "Mathematics",
+      "level": "Primary",
+      "learningObjectives": [
+        "Explain a whole",
+        "Identify halves and quarters",
+        "Describe numerator and denominator"
+      ],
+      "segments": [
+        {
+          "id": "frac-intro",
+          "heading": "What is a fraction?",
+          "teacherText": "Sometimes we divide something into equal parts. A fraction represents one or more of those equal parts.",
+          "visualCue": "Show a whole shape divided into equal sections.",
+          "semanticUnits": [
+            "DIVIDE",
+            "EQUAL",
+            "PART",
+            "FRACTION",
+            "REPRESENT"
+          ],
+          "nslSequence": [],
+          "educatorStatus": "pending"
+        },
+        {
+          "id": "frac-whole",
+          "heading": "Whole",
+          "teacherText": "A whole is something complete that has not been divided.",
+          "visualCue": "Show one complete circle.",
+          "semanticUnits": [
+            "WHOLE",
+            "COMPLETE",
+            "NOT_DIVIDED"
+          ],
+          "nslSequence": [],
+          "educatorStatus": "pending"
+        },
+        {
+          "id": "frac-half",
+          "heading": "Half",
+          "teacherText": "When something is divided into two equal parts, each part is called one-half.",
+          "visualCue": "Divide a circle into two equal parts and highlight one.",
+          "semanticUnits": [
+            "DIVIDE",
+            "TWO",
+            "EQUAL",
+            "PART",
+            "ONE_HALF"
+          ],
+          "nslSequence": [],
+          "educatorStatus": "pending"
+        },
+        {
+          "id": "frac-quarter",
+          "heading": "Quarter",
+          "teacherText": "When something is divided into four equal parts, each part is called one-quarter.",
+          "visualCue": "Divide a circle into four equal parts and highlight one.",
+          "semanticUnits": [
+            "DIVIDE",
+            "FOUR",
+            "EQUAL",
+            "PART",
+            "ONE_QUARTER"
+          ],
+          "nslSequence": [],
+          "educatorStatus": "pending"
+        },
+        {
+          "id": "frac-numerator-denominator",
+          "heading": "Numerator and denominator",
+          "teacherText": "The numerator tells us how many parts we have. The denominator tells us the total number of equal parts. In one-quarter, one is the numerator and four is the denominator.",
+          "visualCue": "Display 1/4 and label numerator and denominator.",
+          "semanticUnits": [
+            "NUMERATOR",
+            "HOW_MANY",
+            "PART",
+            "HAVE",
+            "DENOMINATOR",
+            "TOTAL",
+            "EQUAL"
+          ],
+          "nslSequence": [],
+          "educatorStatus": "pending"
+        }
+      ],
+      "questions": [
+        {
+          "id": "fq1",
+          "question": "What is a whole?",
+          "options": [
+            "Something complete",
+            "One small part",
+            "Four equal parts"
+          ],
+          "answer": "Something complete"
+        },
+        {
+          "id": "fq2",
+          "question": "How many equal parts make one-half?",
+          "options": [
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": "2"
+        },
+        {
+          "id": "fq3",
+          "question": "How many equal parts make one-quarter?",
+          "options": [
+            "4",
+            "2",
+            "5"
+          ],
+          "answer": "4"
+        },
+        {
+          "id": "fq4",
+          "question": "What does the denominator tell us?",
+          "options": [
+            "The total number of equal parts",
+            "The number of parts we have",
+            "The colour of the shape"
+          ],
+          "answer": "The total number of equal parts"
+        }
+      ]
+    }
+  ]
+}

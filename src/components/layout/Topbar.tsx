@@ -1,8 +1,16 @@
+
 "use client";
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Home, BookOpen, GraduationCap, Info, Mail, Hand } from "lucide-react";
+import {
+  Home,
+  BookOpen,
+  GraduationCap,
+  Info,
+  Mail,
+  Hand,
+} from "lucide-react";
 
 const links = [
   { href: "/", label: "Home", icon: Home },
@@ -23,10 +31,10 @@ function TopbarView({ pathname }: { pathname: string }) {
         className="
           flex items-center gap-1
           rounded-2xl
-          border border-violet-100/80
-          bg-gradient-to-r from-white/90 via-violet-50/90 to-purple-100/80
+          border border-teal-100
+          bg-white/95
           px-2 py-2
-          shadow-[0_8px_30px_rgba(139,92,246,0.15)]
+          shadow-[0_8px_30px_rgba(15,118,110,0.12)]
           backdrop-blur-xl
         "
       >
@@ -35,16 +43,19 @@ function TopbarView({ pathname }: { pathname: string }) {
           aria-label="Uyono home"
           className="
             flex shrink-0 items-center gap-2 rounded-xl px-3 py-2.5
-            text-sm font-extrabold text-violet-700
-            transition-colors hover:bg-white/80
-            focus-visible:outline-2 focus-visible:outline-violet-500
+            text-sm font-extrabold text-teal-800
+            transition-colors hover:bg-teal-50
+            focus-visible:outline-2 focus-visible:outline-teal-600
           "
         >
           <Hand className="h-5 w-5" aria-hidden="true" />
           <span className="hidden sm:inline">Uyono</span>
         </Link>
 
-        <div className="mx-1 h-6 w-px bg-violet-200/70" aria-hidden="true" />
+        <div
+          className="mx-1 h-6 w-px bg-teal-100"
+          aria-hidden="true"
+        />
 
         <ul className="flex items-center gap-1 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
           {links.map(({ href, label, icon: Icon }) => {
@@ -60,11 +71,11 @@ function TopbarView({ pathname }: { pathname: string }) {
                     flex items-center gap-2 rounded-xl px-3 py-2.5
                     text-sm font-semibold
                     transition-all duration-300 ease-in-out
-                    focus-visible:outline-2 focus-visible:outline-violet-500
+                    focus-visible:outline-2 focus-visible:outline-teal-600
                     ${
                       active
-                        ? "bg-violet-600 text-white shadow-md shadow-violet-200/70"
-                        : "text-slate-600 hover:bg-white/80 hover:text-violet-700"
+                        ? "bg-teal-700 text-white shadow-md shadow-teal-900/15"
+                        : "text-slate-600 hover:bg-teal-50 hover:text-teal-800"
                     }
                   `}
                 >
@@ -74,7 +85,10 @@ function TopbarView({ pathname }: { pathname: string }) {
                     }`}
                     aria-hidden="true"
                   />
-                  <span className="hidden sm:inline whitespace-nowrap">{label}</span>
+
+                  <span className="hidden whitespace-nowrap sm:inline">
+                    {label}
+                  </span>
                 </Link>
               </li>
             );
@@ -85,12 +99,12 @@ function TopbarView({ pathname }: { pathname: string }) {
   );
 }
 
-
 export function TopbarFallback() {
   return <TopbarView pathname="" />;
 }
 
 export default function Topbar() {
   const pathname = usePathname();
+
   return <TopbarView pathname={pathname} />;
 }

@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0.0",
+  "signs": [
+    {
+      "id": "NSL_WATER",
+      "semanticId": "WATER",
+      "displayLabel": "Water",
+      "subjectContexts": [
+        "Basic Science"
+      ],
+      "educatorGloss": null,
+      "regionalVariant": null,
+      "signType": "lexical",
+      "handshape": null,
+      "orientation": null,
+      "location": null,
+      "movement": null,
+      "facialExpression": null,
+      "bodyPosture": null,
+      "animation": {
+        "asset": null,
+        "clip": null,
+        "keyframeData": null
+      },
+      "sourceRecordingId": null,
+      "contributorId": null,
+      "reviewedBy": [],
+      "approvalStatus": "pending",
+      "notes": "Placeholder only. Educator supplies NSL form and validates it; do not treat this as an approved sign."
+    }
+  ]
+}
