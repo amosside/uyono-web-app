@@ -75,7 +75,7 @@ function TopbarView({ pathname }: { pathname: string }) {
                     ${
                       active
                         ? "bg-teal-700 text-white shadow-md shadow-teal-900/15"
-                        : "text-slate-600 hover:bg-teal-50 hover:text-teal-800"
+                        : "text-slate-600 hover:bg-teal-200 hover:text-teal-800"
                     }
                   `}
                 >

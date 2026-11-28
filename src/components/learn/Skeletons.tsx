@@ -39,3 +39,22 @@ export function TopicListSkeleton() {
     </div>
   );
 }
+
+export function SubjectListSkeleton() {
+  return (
+    <div
+      className="animate-pulse space-y-6"
+      aria-busy="true"
+      aria-label="Loading subjects"
+    >
+      <div className="h-5 w-28 rounded-full bg-teal-100" />
+      <div className="h-9 w-64 rounded-xl bg-teal-100" />
+
+      <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        {[0, 1, 2, 3].map((i) => (
+          <div key={i} className="h-48 rounded-3xl bg-teal-50" />
+        ))}
+      </div>
+    </div>
+  );
+}

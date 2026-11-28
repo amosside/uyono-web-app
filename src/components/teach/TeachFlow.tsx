@@ -1,7 +1,7 @@
 
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -12,11 +12,14 @@ import {
   Send,
   PartyPopper,
 } from "lucide-react";
-import { subjects } from "@/lib/data";
+import { subjects as staticSubjects } from "@/lib/data";
+import {getCurriculum} from "@/lib/curriculum";
+import type { Subject } from "@/lib/types";
 import { themes } from "@/lib/subject-theme";
 import { splitIntoLines } from "@/lib/segments";
 import { submitContribution } from "@/lib/contributions";
 import WriteStep from "./WriteStep";
+import { SubjectListSkeleton } from "../learn/Skeletons";
 
 type Step = "where" | "write" | "review" | "done";
 
@@ -32,6 +35,7 @@ const NEW = "__new";
 export default function TeachFlow() {
   const [step, setStep] = useState<Step>("where");
   const [subjectSlug, setSubjectSlug] = useState("");
+  const [lessonTitle, setLessonTitle] = useState("");
   const [topicChoice, setTopicChoice] = useState("");
   const [newTopic, setNewTopic] = useState("");
   const [text, setText] = useState("");
@@ -39,8 +43,18 @@ export default function TeachFlow() {
   const [answer, setAnswer] = useState("");
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const [availableSubjects, setAvailableSubjects] = useState<Subject[]>(staticSubjects);
+  const [loadingCurriculum, setLoadingCurriculum] = useState("");
 
-  const subject = subjects.find((s) => s.slug === subjectSlug);
+  useEffect(() => {
+    getCurriculum()
+    .then(setAvailableSubjects)
+    .catch((error: unknown) => {
+      console.error("Could not load curriculum:", error);
+    });
+  }, []);
+
+  const subject = availableSubjects.find((s) => s.slug === subjectSlug);
   const isNew = topicChoice === NEW;
 
   const topicTitle = isNew
@@ -59,6 +73,7 @@ export default function TeachFlow() {
     setQuestion("");
     setAnswer("");
     setError(null);
+    setLessonTitle("");
   };
 
   const submit = async () => {
@@ -73,6 +88,7 @@ export default function TeachFlow() {
         subjectTitle: subject.title,
         topicSlug: isNew ? null : topicChoice,
         topicTitle,
+        lessonTitle,
         isNewTopic: isNew,
         text: text.trim(),
         lines,
@@ -81,14 +97,30 @@ export default function TeachFlow() {
       });
 
       setStep("done");
-    } catch {
+    } catch (error: unknown) {
+      console.error("Lesson submission failed:", error);
+
+      if (error instanceof Error) {
+        console.error("Error message:", error.message);
+        console.error("Error stack:", error.stack);
+      }
       setError(
-        "Could not save your lesson. Check your connection and try again."
+        error instanceof Error
+        ? `Could not save your lesson: ${error.message}`
+        : "Could not save your lesson. Please try again."
       );
     } finally {
       setSubmitting(false);
     }
   };
+
+  if (loadingCurriculum) {
+    return (
+      <main className="mx-auto min-h-screen max-w-6xl px-4 py-10 sm:px-6">
+          <SubjectListSkeleton/>
+      </main>
+    )
+  }
 
   return (
     <div>
@@ -149,7 +181,7 @@ export default function TeachFlow() {
             </h2>
 
             <div className="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-4">
-              {subjects.map((s) => {
+              {availableSubjects.map((s) => {
                 const { icon: Icon, tile } = themes[s.theme];
                 const selected = s.slug === subjectSlug;
 
@@ -222,7 +254,7 @@ export default function TeachFlow() {
                   maxLength={60}
                   placeholder="Name of the new topic"
                   aria-label="Name of the new topic"
-                  className="mt-4 w-full max-w-md rounded-2xl border-2 border-teal-100 px-4 py-3 text-base font-semibold text-slate-700 outline-none transition placeholder:font-normal placeholder:text-slate-400 focus:border-teal-500 focus:ring-4 focus:ring-teal-50"
+                  className="mt-4 w-full max-w-md rounded-2xl border-2 border-teal-100 px-4 py-3 text-base font-semibold text-slate-700 outline-none transition placeholder:font-normal placeholder:text-slate-400  "
                 />
               )}
             </div>
@@ -249,6 +281,8 @@ export default function TeachFlow() {
           subjectTitle={subject.title}
           text={text}
           setText={setText}
+          lessonTitle={lessonTitle}
+          setLessonTitle={setLessonTitle}
           question={question}
           setQuestion={setQuestion}
           answer={answer}
@@ -273,6 +307,10 @@ export default function TeachFlow() {
             <span className="rounded-full bg-teal-50 px-4 py-1 text-teal-800">
               {topicTitle}
               {isNew ? " (new topic)" : ""}
+            </span>
+
+            <span className="rounded-full bg-teal-50 px-4 py-1 text-teal-800">
+              {lessonTitle}
             </span>
           </div>
 

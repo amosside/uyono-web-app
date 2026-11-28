@@ -4,6 +4,7 @@ import { Suspense } from "react";
 import { Canvas } from "@react-three/fiber";
 import { Html } from "@react-three/drei";
 import AvatarModel from "./AvatarModel";
+import {useProgress} from "@react-three/drei";
 
 interface AvatarFigureProps {
   signing: boolean;
@@ -11,12 +12,17 @@ interface AvatarFigureProps {
 }
 
 function AvatarLoading() {
+  const {active} = useProgress();
+
+  if (!active) return null;
+
   return (
-    <Html center>
-      <div className="rounded-xl bg-white/80 px-4 py-2 text-sm font-semibold text-violet-700 shadow">
-        Preparing Uyono...
-      </div>
-    </Html>
+    <div className="absolute inset-0 z-20 flex items-center justify-center pointer-events-none">
+    <div className="rounded-xl bg-white/80 px-4 py-2 text-sm font-semibold text-teal-700 shadow">
+      Preparing Uyono...
+    </div>
+  </div>
+
   );
 }
 
@@ -55,10 +61,12 @@ export default function AvatarFigure({
           intensity={0.8}
         />
 
-        <Suspense fallback={<AvatarLoading />}>
+        <Suspense fallback={null}>
           <AvatarModel signing={signing} />
         </Suspense>
       </Canvas>
+
+      <AvatarLoading/>
     </div>
   );
 }

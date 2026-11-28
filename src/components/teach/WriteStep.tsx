@@ -13,12 +13,14 @@ import {
 } from "lucide-react";
 import SymbolPalette from "./SymbolPalette";
 import { useSpeech } from "@/lib/speech";
-import { simplifyForKids } from "@/lib/simplify";
+import { simplifyWithSource } from "@/lib/simplify";
 import type { SubjectKey } from "@/lib/types";
 
 type Props = {
   subjectKey: SubjectKey;
   subjectTitle: string;
+  lessonTitle: string;
+  setLessonTitle: (value: string) => void;
   text: string;
   setText: React.Dispatch<React.SetStateAction<string>>;
   question: string;
@@ -36,6 +38,8 @@ export default function WriteStep({
   subjectTitle,
   text,
   setText,
+  lessonTitle,
+  setLessonTitle,
   question,
   setQuestion,
   answer,
@@ -45,6 +49,7 @@ export default function WriteStep({
 }: Props) {
   const [mode, setMode] = useState<"text" | "speech">("text");
   const [tidying, setTidying] = useState(false);
+  const [tidySource, setTidySource] = useState<string | null>(null);
   const [tidyError, setTidyError] = useState<string | null>(null);
   const [undoText, setUndoText] = useState<string | null>(null);
   const areaRef = useRef<HTMLTextAreaElement>(null);
@@ -82,9 +87,10 @@ export default function WriteStep({
     setTidyError(null);
 
     try {
-      const result = await simplifyForKids(text, subjectTitle);
+      const result = await simplifyWithSource(text, subjectTitle);
       setUndoText(text);
-      setText(result);
+      setText(result.text);
+      setTidySource(result.source ? String(result.source) : null)
     } catch {
       setTidyError("Could not tidy the text. Please try again.");
     } finally {
@@ -98,7 +104,7 @@ export default function WriteStep({
   };
 
   const qaIncomplete = Boolean(question.trim()) !== Boolean(answer.trim());
-  const canContinue = text.trim().length >= 10 && !qaIncomplete;
+  const canContinue = lessonTitle.trim().length >= 3 && text.trim().length >= 10 && !qaIncomplete;
 
   const modeBtn = (active: boolean) =>
     `flex items-center gap-2 rounded-2xl px-5 py-3 font-bold transition ${
@@ -183,6 +189,24 @@ export default function WriteStep({
             )}
           </div>
         )}
+        
+        <div>
+  <label
+    htmlFor="lesson-title"
+    className="mb-2 block text-lg font-extrabold text-slate-900"
+  >
+    Lesson title
+  </label>
+
+  <input
+    id="lesson-title"
+    value={lessonTitle}
+    onChange={(e) => setLessonTitle(e.target.value)}
+    maxLength={80}
+    placeholder="e.g. How Rain Forms"
+    className="w-full rounded-2xl border-2 border-teal-100 px-4 py-3 text-lg font-semibold text-slate-700 outline-none transition placeholder:font-normal placeholder:text-slate-400 focus:border-teal-500 focus:ring-4 focus:ring-teal-50"
+  />
+</div>
 
         <div>
           <label
@@ -230,6 +254,14 @@ export default function WriteStep({
           <Sparkles className="h-5 w-5" />
           {tidying ? "Tidying…" : "Tidy for young learners"}
         </button>
+        {tidySource && (
+          <span className="text-sm font-semibold text-teal-700">
+            {tidySource.toLowerCase().includes("device")
+             ? "Tidied on your device"
+             : "Tidied in the cloud"
+            }
+          </span>
+        )}
 
         {undoText !== null && (
           <button

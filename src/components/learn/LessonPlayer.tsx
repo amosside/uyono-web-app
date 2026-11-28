@@ -6,9 +6,9 @@ import { Play, Pause, RotateCcw, SkipBack, SkipForward } from "lucide-react";
 import AvatarFigure from "../Avatar/AvatarFigure";
 import TutorChat from "./TutorChat";
 import { segmentDuration } from "@/lib/lesson";
-import type { Topic } from "@/lib/types";
+import type { Lesson } from "@/lib/curriculum";
 
-export default function LessonPlayer({ topic }: { topic: Topic }) {
+export default function LessonPlayer({ topic }: { topic: Lesson }) {
   const { segments } = topic;
   const last = segments.length - 1;
 

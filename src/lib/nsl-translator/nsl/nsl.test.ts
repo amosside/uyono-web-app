@@ -69,6 +69,26 @@ describe("translator", () => {
     expect(r.items.length).toBe(3);
     expect(r.attempts).toBe(2);
   });
+  it("waits out a temporary 500 and retries", async () => {
+    let calls = 0;
+    const flaky: TextModel = {
+      generateContent: async () => {
+        if (calls++ < 2) throw new Error("[500 ] This model is currently experiencing high demand.");
+        return { response: { text: () => good } };
+      },
+    };
+    const r = await createTranslator(flaky, { retryDelayMs: 0 })("I am going home.");
+    expect(r.items.length).toBe(3);
+    expect(r.attempts).toBe(3);
+    expect(r.usedFallback).toBe(false);
+  });
+  it("switches to the fallback model when the main one keeps failing", async () => {
+    const down: TextModel = { generateContent: async () => { throw new Error("[500 ] high demand"); } };
+    const r = await createTranslator(down, { retryDelayMs: 0 }, fake(good))("I am going home.");
+    expect(r.items.length).toBe(3);
+    expect(r.usedFallback).toBe(true);
+    expect(r.attempts).toBe(4);
+  });
   it("eval reports failures", async () => {
     const rep = await runEval(createTranslator(fake(good)), examples.slice(0, 2));
     expect(rep.total).toBe(2);
