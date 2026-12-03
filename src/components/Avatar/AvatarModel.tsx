@@ -1,8 +1,9 @@
 "use client";
 
-import { useEffect } from "react";
-import { useAnimations, useGLTF } from "@react-three/drei";
-
+import { useGLTF } from "@react-three/drei";
+import { useHandPose } from "./useHandPose";
+import type { PoseName } from "./handPoses";
+import * as THREE from "three";
 
 interface AvatarModelProps {
   signing: boolean;
@@ -10,40 +11,28 @@ interface AvatarModelProps {
 
 const MODEL_PATH = "/models/uyono-avatar.glb";
 
+// const TEST_POSE: PoseName = "leftMiddleCurl";
+// const TEST_POSE: PoseName = "leftRingCurl";
+// const TEST_POSE: PoseName = "leftPinkyCurl";
+const TEST_POSE: PoseName = "leftIndexCurl";
+
 export default function AvatarModel({ signing }: AvatarModelProps) {
-  const { scene, animations } = useGLTF(MODEL_PATH);
+  const { scene } = useGLTF(MODEL_PATH);
 
-  const { actions, names } = useAnimations(animations, scene);
+  if (process.env.NODE_ENV === "development") {
+    scene.traverse((object) => {
+      if (object instanceof THREE.Bone) {
+        console.log("Avatar bone:", object.name);
+      }
+    });
+  }
 
-  useEffect(() => {
-    if (!names.length) return;
+  const poseName: PoseName = signing ? TEST_POSE : "neutral";
 
-    const findAnimation = (keywords: string[]) =>
-      names.find((name) =>
-        keywords.some((keyword) =>
-          name.toLowerCase().includes(keyword)
-        )
-      );
-
-    const idleName = findAnimation(["idle", "rest"]);
-    const signingName = findAnimation(["signing", "sign"]);
-
-    const activeName = signing
-      ? signingName ?? idleName
-      : idleName ?? signingName;
-
-    if (!activeName) return;
-
-    const activeAction = actions[activeName];
-
-    if (!activeAction) return;
-
-    activeAction.reset().fadeIn(0.25).play();
-
-    return () => {
-      activeAction.fadeOut(0.2);
-    };
-  }, [signing, actions, names]);
+  useHandPose({
+    scene,
+    poseName,
+  });
 
   return (
     <group position={[0, -0.9, 0]}>

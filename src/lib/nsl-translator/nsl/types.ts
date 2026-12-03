@@ -1,6 +1,6 @@
 export type Direction = "to_self" | "to_other";
 
-export interface SignEntry {
+export type SignEntry = {
   id: string;
   gloss: string;
   type: string;
@@ -41,4 +41,33 @@ export interface HoldoutEntry {
   n: number;
   english: string;
   items: SignItem[] | null;
+}
+
+export type HandSide = "left" | "right" | "both";
+
+export type BodyLocation =
+  | "neutral"
+  | "chest"
+  | "forehead"
+  | "jaw"
+  | "lips"
+  | "shoulder"
+  | "eyes";
+
+export type MovementType =
+  | "static"
+  | "forward"
+  | "backward"
+  | "sideways"
+  | "circular"
+  | "up_down"
+  | "repeated";
+
+export interface SignAnimation {
+  signId: string;
+  handshape: string;
+  handSide: HandSide;
+  location: BodyLocation;
+  movement: MovementType;
+  nonManual?: string;
 }
